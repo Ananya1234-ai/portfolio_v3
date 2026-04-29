@@ -68,7 +68,7 @@ const About = () => {
                     Passionate Frontend Developer
                   </h3>
                   <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                    With over 4 years of hands-on experience in  building scalable and user-friendly web applications using React.js, 
+                    With over 4+ years of hands-on experience in  building scalable and user-friendly web applications using React.js, 
                     I specialize in creating robust, scalable, and user-friendly applications. 
                     My journey in software development has equipped me with a diverse skill set 
                     spanning modern frontend frameworks, backend technologies, and mobile platforms.

@@ -47,7 +47,7 @@ npm run preview
 ## 📁 Project Structure
 
 ```
-yashwanth-portfolio/
+ananya-portfolio/
 ├── src/
 │   ├── components/         # React components
 │   │   ├── Navbar.jsx     # Navigation with smooth scroll
